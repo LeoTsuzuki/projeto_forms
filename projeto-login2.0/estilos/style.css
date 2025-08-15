@@ -1,0 +1,119 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body,html{
+    width: 100vw;
+    height: 100vh;
+    background: url("../imagens/desktop.jpg");
+    background-size: cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Oswald", sans-serif;
+}
+
+@media screen and (max-width: 700px){
+
+    body,html{
+        background: url("../imagens/small-screen.jpg");
+        background-size: cover;
+    }
+}
+
+main{
+   background-color: rgba(0, 0, 0, 0.007);
+   border-radius: 15px;
+   height: 500px;
+   width: 400px;
+   padding: 30px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.288);
+    backdrop-filter: blur(9px);
+}
+
+#form{
+    display: flex;
+    flex-flow: column wrap;
+    gap: 20px;
+}
+
+#form > h2{
+    text-align: center;
+    color: white;
+    text-shadow: 0px 2px 2px rgba(0, 0, 0, 0.432);
+    font-size: 2em;
+    letter-spacing: 0.1em;
+    margin-bottom: 20px;
+}
+
+.campo > label{
+    display: none;
+}
+
+.campo{
+    margin-top: 10px;
+    border: 1px solid white;
+    border-radius: 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    padding: 10px;
+    height: 40px;
+}
+
+.campo img{
+    width: 25px;
+    height: auto;
+    padding-right: 5px;
+}
+
+.campo input{
+    background-color: transparent;
+    border: none;
+    width:280px;
+}
+
+.campo > input::placeholder {
+    color: white;
+}
+
+.campo input:focus{
+    outline: none;
+    background-color: transparent;
+    border: none;
+}
+
+#auxiliar{
+    margin-top: 20px;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-between;
+    color: white;
+}
+
+#auxiliar  a{
+    text-decoration: none;
+    color: white;
+}
+
+input[type="submit"]{
+    color: rgba(0, 0, 0, 0.603);
+    border: none;
+    margin-top: 20px ;
+    padding: 10px;
+    border-radius: 15px;
+    width: 100%;
+    font-size: 1em;
+    box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.185);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover{
+    border: 1px solid black;
+}
+
